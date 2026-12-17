@@ -79,7 +79,7 @@ def buscar_musicbrainz(mood):
     try:
         respuesta = requests.get(
             "https://musicbrainz.org/ws/2/recording/",
-            headers={"User-Agent": "AgentitoMood/1.0 ( marlensd97@gmail.com )"},
+            headers={"User-Agent": "AgentitoMood/1.0"},
             params={"query": f"tag:{ETIQUETAS[mood]}", "fmt": "json", "limit": 5},
             timeout=15,
         )
